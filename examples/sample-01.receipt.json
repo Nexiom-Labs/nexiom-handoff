@@ -1,0 +1,13 @@
+{
+  "version": "0.1",
+  "id": "sample-01",
+  "from": "reader",
+  "to": "planner",
+  "request_commit": "0123456789abcdef0123456789abcdef01234567",
+  "status": "completed",
+  "result": {
+    "path": "samples.csv",
+    "challenge": "sample-01-read",
+    "blob_sha": "105ae63258275c10c36e144e21cb02b1770a02a1"
+  }
+}
