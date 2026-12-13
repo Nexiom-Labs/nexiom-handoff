@@ -1,0 +1,13 @@
+{
+  "version": "0.1",
+  "id": "sample-01",
+  "from": "planner",
+  "to": "reader",
+  "operation": "read_repository",
+  "repository": "example/research-demo",
+  "branch": "main",
+  "input": {
+    "path": "samples.csv",
+    "challenge": "sample-01-read"
+  }
+}
