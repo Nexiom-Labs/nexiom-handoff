@@ -1,0 +1,9 @@
+{
+  "version": "0.1",
+  "id": "sample-01",
+  "from": "reader",
+  "to": "planner",
+  "request_commit": "0123456789abcdef0123456789abcdef01234567",
+  "status": "blocked",
+  "blocker": "The dataset is unavailable at the requested commit."
+}
